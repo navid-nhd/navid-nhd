@@ -1,6 +1,6 @@
 # Hi, I'm Navid 👋
 
-**Frontend Developer** with 5+ years building fast, polished web apps — now focused on **Web3**.
+**Frontend Developer** with 6+ years building fast, polished web apps — now focused on **Web3**.
 
 I build dApps and Web3 frontends with **React, Next.js, wagmi, viem & RainbowKit**.
 AI-assisted development (Claude) is part of my daily workflow — but I understand, review and own every line I ship.
